@@ -2109,8 +2109,8 @@
 		input[type="email"]:focus,
 		select:focus,
 		textarea:focus {
-			border-color: #e89980;
-			box-shadow: 0 0 0 2px #e89980;
+				border-color: #008080;
+				box-shadow: 0 0 0 2px #008080;
 		}
 
 	select {
